@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RKVN — Rikevski Vision</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      color: #111;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      z-index: 1000;
+    }
+    header img {
+      height: 40px;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+    }
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+    }
+    .hero {
+      text-align: center;
+      padding: 5rem 1rem;
+      background: linear-gradient(135deg, #e5e5e5, #fafafa);
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      border-radius: 9999px;
+      font-weight: bold;
+      text-decoration: none;
+      background: #111;
+      color: #fff;
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #111;
+      color: #111;
+    }
+    .products {
+      max-width: 1200px;
+      margin: 3rem auto;
+      padding: 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .product {
+      background: #fff;
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+    }
+    .product img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+    .product-content {
+      padding: 1rem;
+    }
+    .product-content h3 {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+    .product-content p {
+      margin: 0.5rem 0;
+      color: #555;
+    }
+    footer {
+      background: #fff;
+      border-top: 1px solid #ddd;
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 3rem;
+    }
+    .checkout {
+      max-width: 600px;
+      margin: 3rem auto;
+      background: #fff;
+      border-radius: 1rem;
+      padding: 2rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .checkout h2 {
+      margin-top: 0;
+      margin-bottom: 1rem;
+    }
+    .checkout label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+    .checkout input, .checkout select, .checkout textarea {
+      width: 100%;
+      padding: 0.75rem;
+      border-radius: 0.5rem;
+      border: 1px solid #ccc;
+      margin-bottom: 1rem;
+      font-size: 1rem;
+    }
+    .checkout button {
+      padding: 1rem;
+      background: #111;
+      color: #fff;
+      font-weight: bold;
+      border: none;
+      border-radius: 0.5rem;
+      cursor: pointer;
+      width: 100%;
+    }
+    .checkout button:hover {
+      background: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="A_logo_for_a_brand_named_RKVN,_with_the_tagline_\"R.png" alt="RKVN Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#checkout">Checkout</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>RKVN — Rikevski Vision</h1>
+    <p>Улична мода с чист силует, премиум материи и limited drops.</p>
+    <a href="#shop" class="btn">Shop the Drop</a>
+    <a href="#about" class="btn btn-outline">За Бранда</a>
+  </section>
+
+  <section id="shop" class="products">
+    <div class="product">
+      <img src="/rkvn-tee.jpg" alt="RKVN T-Shirt">
+      <div class="product-content">
+        <h3>RKVN Core Tee</h3>
+        <p>49 лв.</p>
+        <a href="#checkout" class="btn">Купи</a>
+      </div>
+    </div>
+    <div class="product">
+      <img src="/rkvn-hoodie.jpg" alt="RKVN Hoodie">
+      <div class="product-content">
+        <h3>RKVN Oversize Hoodie</h3>
+        <p>109 лв.</p>
+        <a href="#checkout" class="btn">Купи</a>
+      </div>
+    </div>
+    <div class="product">
+      <img src="/rkvn-cap.jpg" alt="RKVN Cap">
+      <div class="product-content">
+        <h3>RKVN Cap</h3>
+        <p>39 лв.</p>
+        <a href="#checkout" class="btn">Купи</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="max-width: 900px; margin: 3rem auto; padding: 0 1rem; text-align: center;">
+    <h2>Историята зад RKVN</h2>
+    <p style="margin-top: 1rem; color: #555;">RKVN (Rikevski Vision) е български streetwear бранд с фокус върху чисти линии, качествени материи и лимитирани серии. Всеки drop е малка колекция с характер, създадена за хора, които ценят детайла.</p>
+  </section>
+
+  <section id="checkout" class="checkout">
+    <h2>Checkout</h2>
+    <form>
+      <label for="name">Име и фамилия</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Имейл</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Телефон</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="address">Адрес за доставка</label>
+      <textarea id="address" name="address" rows="3" required></textarea>
+
+      <label for="product">Избери продукт</label>
+      <select id="product" name="product" required>
+        <option value="">-- Избери --</option>
+        <option value="tee">RKVN Core Tee — 49 лв.</option>
+        <option value="hoodie">RKVN Oversize Hoodie — 109 лв.</option>
+        <option value="cap">RKVN Cap — 39 лв.</option>
+      </select>
+
+      <label for="payment">Метод на плащане</label>
+      <select id="payment" name="payment" required>
+        <option value="cod">Наложен платеж</option>
+        <option value="card">Карта</option>
+        <option value="paypal">PayPal</option>
+      </select>
+
+      <button type="submit">Завърши поръчката</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 RKVN — Всички права запазени.</p>
+  </footer>
+
+</body>
+</html>
